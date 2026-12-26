@@ -1,0 +1,205 @@
+{
+  "sports": [
+    {"id": "football", "name": "Football"},
+    {"id": "basketball", "name": "Basketball"},
+    {"id": "tennis", "name": "Tennis"}
+  ],
+  "events": [
+    {
+      "id": "evt-1001",
+      "sport": "football",
+      "date": "2025-03-08",
+      "event": {
+        "id": "evt-1001",
+        "sport": "football",
+        "status": "finished",
+        "start_time": "2025-03-08T15:00:00Z",
+        "round": "Matchday 12",
+        "tournament": {"id": "trn-101", "name": "National Community Cup", "season": "2025"},
+        "home_team": {"id": "tea-01", "name": "Meadowbrook FC"},
+        "away_team": {"id": "tea-02", "name": "Stonebridge United"},
+        "score": {"home": 2, "away": 1},
+        "venue": {"name": "Meadowbrook Park", "city": "Fairview"}
+      },
+      "details": {
+        "statistics": {
+          "possession": {"home": 54, "away": 46},
+          "shots": {"home": 13, "away": 9},
+          "shots_on_target": {"home": 6, "away": 3},
+          "corners": {"home": 7, "away": 4},
+          "fouls": {"home": 10, "away": 12}
+        },
+        "lineups": {
+          "home": {
+            "formation": "4-3-3",
+            "players": ["Alex Morgan", "Jordan Lee", "Sam Patel", "Riley Chen", "Casey Brooks", "Jamie Rivera", "Taylor Nguyen", "Morgan Blake", "Avery Diaz", "Quinn Harper", "Rowan Ellis"]
+          },
+          "away": {
+            "formation": "4-4-2",
+            "players": ["Drew Carter", "Kai Robinson", "Reese Walker", "Sage Mitchell", "Blake Turner", "Finley Adams", "Emerson Price", "Harper Reed", "Marlowe Hughes", "Oakley Foster", "Parker Grant"]
+          }
+        }
+      }
+    },
+    {
+      "id": "evt-1002",
+      "sport": "football",
+      "date": "2025-03-09",
+      "event": {
+        "id": "evt-1002",
+        "sport": "football",
+        "status": "finished",
+        "start_time": "2025-03-09T17:30:00Z",
+        "round": "Matchday 12",
+        "tournament": {"id": "trn-102", "name": "Regional League", "season": "2025"},
+        "home_team": {"id": "tea-03", "name": "Lakeside Rovers"},
+        "away_team": {"id": "tea-04", "name": "Hilltop Athletic"},
+        "score": {"home": 0, "away": 0},
+        "venue": {"name": "Lakeside Ground", "city": "Clearwater"}
+      },
+      "details": {
+        "statistics": {
+          "possession": {"home": 48, "away": 52},
+          "shots": {"home": 8, "away": 11},
+          "shots_on_target": {"home": 2, "away": 4},
+          "corners": {"home": 3, "away": 6},
+          "fouls": {"home": 14, "away": 9}
+        }
+      }
+    },
+    {
+      "id": "evt-2001",
+      "sport": "basketball",
+      "date": "2025-03-08",
+      "event": {
+        "id": "evt-2001",
+        "sport": "basketball",
+        "status": "finished",
+        "start_time": "2025-03-08T19:00:00Z",
+        "tournament": {"id": "trn-201", "name": "Continental Basketball League", "season": "2025"},
+        "home_team": {"id": "tea-11", "name": "Harbor City Hawks"},
+        "away_team": {"id": "tea-12", "name": "Prairie View Bears"},
+        "score": {"home": 98, "away": 104},
+        "venue": {"name": "Harbor Arena", "city": "Port Ellery"}
+      },
+      "details": {
+        "statistics": {
+          "field_goal_pct": {"home": 44.5, "away": 47.8},
+          "three_point_pct": {"home": 35.1, "away": 39.4},
+          "rebounds": {"home": 41, "away": 46},
+          "assists": {"home": 22, "away": 27},
+          "turnovers": {"home": 15, "away": 12}
+        }
+      }
+    },
+    {
+      "id": "evt-2002",
+      "sport": "basketball",
+      "date": "2025-03-09",
+      "event": {
+        "id": "evt-2002",
+        "sport": "basketball",
+        "status": "finished",
+        "start_time": "2025-03-09T19:30:00Z",
+        "tournament": {"id": "trn-201", "name": "Continental Basketball League", "season": "2025"},
+        "home_team": {"id": "tea-13", "name": "Summit Ridge Storm"},
+        "away_team": {"id": "tea-14", "name": "Copper Valley Comets"},
+        "score": {"home": 112, "away": 110},
+        "venue": {"name": "Ridge Fieldhouse", "city": "Summit Ridge"}
+      },
+      "details": {
+        "statistics": {
+          "field_goal_pct": {"home": 49.2, "away": 48.1},
+          "three_point_pct": {"home": 41.0, "away": 37.5},
+          "rebounds": {"home": 44, "away": 39},
+          "assists": {"home": 29, "away": 25},
+          "turnovers": {"home": 11, "away": 14}
+        },
+        "lineups": {
+          "home": {
+            "starters": ["Avery Diaz", "Quinn Harper", "Rowan Ellis", "Casey Brooks", "Jamie Rivera"]
+          },
+          "away": {
+            "starters": ["Finley Adams", "Emerson Price", "Harper Reed", "Oakley Foster", "Parker Grant"]
+          }
+        }
+      }
+    },
+    {
+      "id": "evt-3001",
+      "sport": "tennis",
+      "date": "2025-03-08",
+      "event": {
+        "id": "evt-3001",
+        "sport": "tennis",
+        "status": "finished",
+        "start_time": "2025-03-08T13:00:00Z",
+        "round": "Quarter-final",
+        "tournament": {"id": "trn-301", "name": "Spring Open", "season": "2025"},
+        "home_team": {"id": "ply-31", "name": "Casey Rivera"},
+        "away_team": {"id": "ply-32", "name": "Taylor Brooks"},
+        "score": {"home": 2, "away": 1},
+        "venue": {"name": "Spring Open Center Court", "city": "Fairview"}
+      },
+      "details": {
+        "statistics": {
+          "aces": {"home": 9, "away": 6},
+          "double_faults": {"home": 3, "away": 5},
+          "first_serve_pct": {"home": 64.0, "away": 59.5},
+          "break_points_won": {"home": 4, "away": 2}
+        },
+        "h2h": {
+          "played": 3,
+          "home_wins": 2,
+          "away_wins": 1,
+          "matches": [
+            {"date": "2024-08-17", "winner": "Casey Rivera", "score": "2-1"},
+            {"date": "2024-11-02", "winner": "Taylor Brooks", "score": "2-0"},
+            {"date": "2025-02-14", "winner": "Casey Rivera", "score": "2-1"}
+          ]
+        }
+      }
+    },
+    {
+      "id": "evt-3002",
+      "sport": "tennis",
+      "date": "2025-03-09",
+      "event": {
+        "id": "evt-3002",
+        "sport": "tennis",
+        "status": "finished",
+        "start_time": "2025-03-09T13:00:00Z",
+        "round": "Semi-final",
+        "home_team": {"id": "ply-33", "name": "Morgan Blake"},
+        "away_team": {"id": "ply-34", "name": "Avery Chen"},
+        "score": {"home": 0, "away": 2},
+        "venue": {"name": "Spring Open Center Court", "city": "Fairview"}
+      }
+    },
+    {
+      "id": "evt-3003",
+      "sport": "tennis",
+      "date": "2025-03-08",
+      "event": {
+        "id": "evt-3003",
+        "sport": "tennis",
+        "status": "finished",
+        "start_time": "2025-03-08T16:00:00Z",
+        "round": "Quarter-final",
+        "tournament": {"id": "trn-301", "name": "Spring Open", "season": "2025"},
+        "home_team": {"id": "ply-35", "name": "Jordan Lee"},
+        "away_team": {"id": "ply-36", "name": "Sam Patel"},
+        "score": {"home": 2, "away": 0},
+        "venue": {"name": "Spring Open Court 1", "city": "Fairview"}
+      },
+      "details": {
+        "statistics": {
+          "aces": {"home": 5, "away": 3},
+          "double_faults": {"home": 1, "away": 4},
+          "first_serve_pct": {"home": 71.0, "away": 62.5},
+          "break_points_won": {"home": 3, "away": 1}
+        }
+      }
+    }
+  ]
+}
